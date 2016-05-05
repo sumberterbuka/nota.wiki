@@ -17,5 +17,6 @@
 * Penulis dokumentasi/tutorial
 * Advocate
 * Sysadmin - maintain infrastruktur projek
+* Penterjemah (translator)
 
 ## Langkah-langkah
