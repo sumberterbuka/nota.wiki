@@ -12,4 +12,10 @@
 
 ## Peranan
 
+* Programmer - menyumbang code
+* Bug reporter
+* Penulis dokumentasi/tutorial
+* Advocate
+* Sysadmin - maintain infrastruktur projek
+
 ## Langkah-langkah
