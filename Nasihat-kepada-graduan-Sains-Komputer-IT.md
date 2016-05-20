@@ -11,3 +11,5 @@ Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa pand
 ## Daftar akaun github/bitbucket/gitlab
 
 ## Masuk kelas intensif Bahasa Inggeris
+
+## Libatkan diri sekurang-kurangnya dalam satu projek open source
