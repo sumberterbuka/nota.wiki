@@ -2,6 +2,6 @@ Pertama sekali, tahniah kerana anda telah berjaya menamatkan pengajian dalam bid
 
 Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa panduan yang diharapkan boleh membantu anda dalam memulakan kerjaya sebagai *software developer*.
 
-## Dapatkan domain name
+## Dapatkan domain name personal
 
-## Daftar akaun github
+## Daftar akaun github/bitbucket/gitlab
