@@ -4,4 +4,8 @@ Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa pand
 
 ## Dapatkan domain name personal
 
+## Setup email menggunakan domain personal di atas
+
+## Bina website/blog peribadi
+
 ## Daftar akaun github/bitbucket/gitlab
