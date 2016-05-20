@@ -9,3 +9,5 @@ Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa pand
 ## Bina website/blog peribadi
 
 ## Daftar akaun github/bitbucket/gitlab
+
+## Masuk kelas intensif Bahasa Inggeris
