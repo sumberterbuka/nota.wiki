@@ -13,3 +13,7 @@ Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa pand
 ## Masuk kelas intensif Bahasa Inggeris
 
 ## Libatkan diri sekurang-kurangnya dalam satu projek open source
+
+# Rujukan
+1. http://danielpocock.com/getting-selected-for-google-summer-of-code-2016
+1. http://www.joelonsoftware.com/articles/CollegeAdvice.html
