@@ -21,6 +21,9 @@
 
 ## Langkah-langkah
 
+### Belajar GIT / Version Control System (VCS)
+Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial (hg). Konsep kesemuanya sama - untuk menjejaki sebarang perubahan pada *code* atau sebarang fail teks dalam projek.
+
 ### Daftar akaun Github
 
 * Email perlu disahkan sebelum boleh terlibat dalam mana-mana projek.
