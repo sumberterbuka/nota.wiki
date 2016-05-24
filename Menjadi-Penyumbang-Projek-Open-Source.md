@@ -9,6 +9,14 @@
     * Dll
 
 ## Projek pilihan
+Terdapat banyak sekali projek-projek di Github (atau tempat lain) yang anda boleh pilih untuk memberi sumbangan jadi senarai di sini hanyalah sedikit cadangan untuk anda bermula:-
+
+* Drupal - https://www.drupal.org/contribute
+* Wordpress - https://codex.wordpress.org/Contributing_to_WordPress
+
+Untuk latihan, boleh bermula dengan repo berikut:-
+
+* https://github.com/sumberterbuka/workshop
 
 ## Peranan
 
