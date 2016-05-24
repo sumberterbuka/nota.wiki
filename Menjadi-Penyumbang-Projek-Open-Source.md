@@ -43,6 +43,8 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 
 * Email perlu disahkan sebelum boleh terlibat dalam mana-mana projek.
 
+2 langkah di atas seeloknya dilakukan sebelum bengkel bermula.
+
 ### Submit PR melalui web interface
 
 ### Change code melalui git
