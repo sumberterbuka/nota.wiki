@@ -1,3 +1,5 @@
+Worksyop di MOSC.MY (26th May, 2016 11:00am to 1:00pm) - http://lanyrd.com/2016/moscmy2016/sdzfpk/
+
 ## Kenapa menjadi penyumbang ?
 
 * Membina reputasi
