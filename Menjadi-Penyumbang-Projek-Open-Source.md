@@ -20,3 +20,7 @@
 * Penterjemah (translator)
 
 ## Langkah-langkah
+
+### Daftar akaun Github
+
+* Email perlu disahkan sebelum boleh terlibat dalam mana-mana projek.
