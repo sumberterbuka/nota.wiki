@@ -26,6 +26,8 @@ Untuk latihan, boleh bermula dengan repo berikut:-
 * Advocate
 * Sysadmin - maintain infrastruktur projek
 * Penterjemah (translator)
+* UI/UX
+* User Support
 
 ## Langkah-langkah
 
