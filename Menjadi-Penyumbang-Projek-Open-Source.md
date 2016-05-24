@@ -15,6 +15,9 @@ Terdapat banyak sekali projek-projek di Github (atau tempat lain) yang anda bole
 
 * Drupal - https://www.drupal.org/contribute
 * Wordpress - https://codex.wordpress.org/Contributing_to_WordPress
+* ...
+
+Di atas adalah dalam kategori projek-projek besar/mega, jadi mungkin agak susah jika anda baru hendak bermula. Anda boleh juga mencari projek-projek dalam skala kecil mengikut ruang lingkup minat anda (area of interest) dan cuba menyumbang di sana terlebih dahulu.
 
 Untuk latihan, boleh bermula dengan repo berikut:-
 
