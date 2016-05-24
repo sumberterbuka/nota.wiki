@@ -27,3 +27,7 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 ### Daftar akaun Github
 
 * Email perlu disahkan sebelum boleh terlibat dalam mana-mana projek.
+
+### Submit PR melalui web interface
+
+### Change code melalui git
