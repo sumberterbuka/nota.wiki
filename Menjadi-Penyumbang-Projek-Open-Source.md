@@ -68,4 +68,12 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 
 ### Submit PR melalui web interface
 
+* Buka projek - https://github.com/devkini/posui/
+* Buka fail - https://github.com/devkini/posui/blob/master/README.md
+* Klik butang edit.
+* Edit ...
+* Tekan butang "Propose file change".
+* Page "Comparing changes" akan dipaparkan. Pastikan ianya betul.
+* Tekan "Create pull request".
+
 ### Change code melalui git
