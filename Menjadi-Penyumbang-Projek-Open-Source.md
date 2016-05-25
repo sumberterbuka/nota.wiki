@@ -82,7 +82,7 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 * `git clone https://github.com/yourname/workshop.git`
 * `cd workshop`
 * `git remote add upstream https://github.com/sumberterbuka/workshop`
-* `git checkout -b add-toc master`
+* `git checkout -b add-toc master` **Sentiasa create branch setiap kali ingin buat perubahan**.
 * Edit README.md ...
 * `git add README.md`
 * `git commit -m'Add TOC'`
