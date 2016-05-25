@@ -19,6 +19,19 @@ Terdapat banyak sekali projek-projek di Github (atau tempat lain) yang anda bole
 
 Di atas adalah dalam kategori projek-projek besar/mega, jadi mungkin agak susah jika anda baru hendak bermula. Anda boleh juga mencari projek-projek dalam skala kecil mengikut ruang lingkup minat anda (area of interest) dan cuba menyumbang di sana terlebih dahulu.
 
+### Struktur tipikal
+
+* Komuniti
+   - Owner
+   - Maintainers/Core committer
+   - Contributors
+   - Community members / Users
+* Dokumentasi
+   - README.md
+   - Wiki
+   - Contributing
+   - Licence
+
 Untuk latihan, boleh bermula dengan repo berikut:-
 
 * https://github.com/sumberterbuka/workshop
