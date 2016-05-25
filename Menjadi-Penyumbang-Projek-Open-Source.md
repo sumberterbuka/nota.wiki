@@ -58,6 +58,14 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 
 2 langkah di atas seeloknya dilakukan sebelum bengkel bermula.
 
+### Submit Issue/Ticket
+
+* Check isu sedia ada - gunakan fungsi search.
+* Terangkan dengan jelas masalah atau bug yang ditemui. Apa hasil yang diharapkan, apa yang berlaku, dan langkah demi langkah bagaimana masalah yang sama dapat ditimbulkan semula (reproduce).
+* Jika berkaitan coding, sertakan sekali code snippet atau link ke demo.
+* Sertakan maklumat lengkap sistem - OS, browser version, library dll.
+* Paste error log (jika ada). Guna backtick ````` supaya formatting lebih jelas.
+
 ### Submit PR melalui web interface
 
 ### Change code melalui git
