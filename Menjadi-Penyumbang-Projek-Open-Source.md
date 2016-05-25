@@ -77,3 +77,14 @@ Selain git, vcs yang ada sekarang adalah seperti subversion (svn) atau mercurial
 * Tekan "Create pull request".
 
 ### Change code melalui git
+
+* Fork https://github.com/sumberterbuka/workshop
+* `git clone https://github.com/yourname/workshop.git`
+* `cd workshop`
+* `git remote add upstream https://github.com/sumberterbuka/workshop`
+* `git checkout -b add-toc master`
+* Edit README.md ...
+* `git add README.md`
+* `git commit -m'Add TOC'`
+* `git push origin add-toc`
+* Submit PR
