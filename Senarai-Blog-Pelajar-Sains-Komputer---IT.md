@@ -1,5 +1,5 @@
 Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer atau IT. Untuk panduan dan juga sumber inspirasi, kami senaraikan blog-blog yang bagus daripada pelajar di serata dunia.
 
-[Tess Rinearson](http://tessrinearson.com/blog/) - Carnegie Mellon's School of Computer Science.
-[Nicola Malizia](https://unnikked.ga/) - Computer Engineering UNICAL.
-[Jesse Pollak](http://jessepollak.me/) - Pomona College, CA (2012).
+* [Tess Rinearson](http://tessrinearson.com/blog/) - Carnegie Mellon's School of Computer Science.
+* [Nicola Malizia](https://unnikked.ga/) - Computer Engineering UNICAL.
+* [Jesse Pollak](http://jessepollak.me/) - Pomona College, CA (2012).
