@@ -3,3 +3,4 @@ Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer
 * [Tess Rinearson](http://tessrinearson.com/blog/) - Carnegie Mellon's School of Computer Science.
 * [Nicola Malizia](https://unnikked.ga/) - Computer Engineering UNICAL.
 * [Jesse Pollak](http://jessepollak.me/) - Pomona College, CA (2012).
+* [Jeremy Blum](http://www.jeremyblum.com/category/cornell-uni/) - Cornell University (2013).
