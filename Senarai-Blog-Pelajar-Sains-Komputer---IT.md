@@ -4,3 +4,7 @@ Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer
 * [Nicola Malizia](https://unnikked.ga/) - Computer Engineering UNICAL.
 * [Jesse Pollak](http://jessepollak.me/) - Pomona College, CA (2012).
 * [Jeremy Blum](http://www.jeremyblum.com/category/cornell-uni/) - Cornell University (2013).
+
+## Sumber
+
+* https://www.quora.com/What-are-some-good-active-blogs-of-student-pursuing-CS-Major-in-top-tier-college
