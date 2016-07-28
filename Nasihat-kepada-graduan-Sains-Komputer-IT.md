@@ -17,3 +17,4 @@ Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa pand
 # Rujukan
 1. http://danielpocock.com/getting-selected-for-google-summer-of-code-2016
 1. http://www.joelonsoftware.com/articles/CollegeAdvice.html
+1. https://simpleprogrammer.com/2016/07/18/technical-skills-software-developer/
