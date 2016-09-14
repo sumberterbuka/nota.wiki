@@ -5,6 +5,7 @@ Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer
 * [Jesse Pollak](http://jessepollak.me/) - Pomona College, CA (2012).
 * [Jeremy Blum](http://www.jeremyblum.com/category/cornell-uni/) - Cornell University (2013).
 * [Lai Choon Siang](https://cslai.coolsilon.com/about-me/) - KTAR/Campbell University (2004-2008).
+* [Ky-Cuong Huynh](https://kycode.me/) - 4th year computer science student at UCLA and a software engineering intern with AppFolio.
 
 ## Rujukan
 * https://www.quora.com/What-are-some-good-active-blogs-of-student-pursuing-CS-Major-in-top-tier-college
