@@ -3,6 +3,7 @@ Pertama sekali, tahniah kerana anda telah berjaya menamatkan pengajian dalam bid
 Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa panduan yang diharapkan boleh membantu anda dalam memulakan kerjaya sebagai *software developer*.
 
 ## Dapatkan domain name personal
+Ia bukannya perlu sangat pun sebenarnya tapi dalam proses mendapatkan domain name ini, anda akan belajar banyak perkara. Itu yang penting - _the journey, not the destination_. Anda akan belajar pasal DNS, yang akan banyak membantu dalam pekerjaan anda sebagai software developer nanti.
 
 ## Setup email menggunakan domain personal di atas
 
