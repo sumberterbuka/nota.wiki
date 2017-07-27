@@ -8,6 +8,7 @@ Ia bukannya perlu sangat pun sebenarnya tapi dalam proses mendapatkan domain nam
 ## Setup email menggunakan domain personal di atas
 
 ## Bina website/blog peribadi
+How Blogging Can Help Build Your Career in Software Development - https://stackoverflow.blog/2017/07/21/how-blogging-can-help-build-your-career-in-software-development/
 
 ## Daftar akaun github/bitbucket/gitlab
 
