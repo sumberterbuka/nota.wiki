@@ -1,3 +1,5 @@
+Versi kemaskini di sini - https://dev.to/k4ml/nasihat-kepada-graduan-sains-komputerit-136e.
+
 Pertama sekali, tahniah kerana anda telah berjaya menamatkan pengajian dalam bidang Sains Komputer ataupun Teknologi Maklumat (atau apa2 kursus berkaitan). Ia satu pencapaian yang amat membanggakan dan semestinya anda begitu teruja untuk memulakan kerjaya dalam bidang *software development*.
 
 Pada ruangan ini, kami ingin mengambil kesempatan untuk memberikan beberapa panduan yang diharapkan boleh membantu anda dalam memulakan kerjaya sebagai *software developer*.
