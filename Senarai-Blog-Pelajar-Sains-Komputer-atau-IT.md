@@ -8,6 +8,7 @@ Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer
 * [Ky-Cuong Huynh](https://kycode.me/) - 4th year computer science student at UCLA and a software engineering intern with AppFolio (2016).
 * [Muhammad Akmal Hakim](https://graphql.kickfatigue.com/) - Tutorial GraphQL, pelajar Computer Programming di Kolej Komuniti RTC Gopeng, Perak (2016).
 * [Pratik Karki](https://prertik.me/) - Google Summer of Code 2018, work on better `git rebase` command.
+* [Victor Zhou](https://victorzhou.com/blog/how-i-became-a-programmer/) - Computer Science, Princeton University (2019).
 
 ## Rujukan
 * https://www.quora.com/What-are-some-good-active-blogs-of-student-pursuing-CS-Major-in-top-tier-college
