@@ -1,0 +1,1 @@
+Python adalah salah satu bahasa pengaturcaraan yang banyak digunakan sekarang dalam pelbagai bidang, untuk membangunkan pelbagai jenis aplikasi.
