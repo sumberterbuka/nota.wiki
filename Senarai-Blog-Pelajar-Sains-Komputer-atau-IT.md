@@ -9,7 +9,7 @@ Memiliki blog (teknikal) adalah satu kemestian bagi semua pelajar Sains Komputer
 * [Muhammad Akmal Hakim](https://graphql.kickfatigue.com/) - Tutorial GraphQL, pelajar Computer Programming di Kolej Komuniti RTC Gopeng, Perak (2016).
 * [Pratik Karki](https://prertik.me/) - Google Summer of Code 2018, work on better `git rebase` command.
 * [Victor Zhou](https://victorzhou.com/blog/how-i-became-a-programmer/) - Computer Science, Princeton University (2019).
-* [Raflie Zainuddin](https://ye-yu.github.io/portfolio/) - Bachelor of Computer Science (Hons.) Majoring Data Science,  Multimedia University, Malaysia.
+* [Raflie Zainuddin](https://ye-yu.github.io/portfolio/) - Bachelor of Computer Science (Hons.) Majoring Data Science,  Multimedia University, Malaysia (2020).
 
 ## Rujukan
 * https://www.quora.com/What-are-some-good-active-blogs-of-student-pursuing-CS-Major-in-top-tier-college
